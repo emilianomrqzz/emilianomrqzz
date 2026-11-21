@@ -1,6 +1,6 @@
 **hey, i build things**
 
-backend engineer — go, python and java
+software engineering student | backend developer 
 
 aiming for distributed systems next
 
