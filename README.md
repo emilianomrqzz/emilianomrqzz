@@ -6,7 +6,7 @@ aiming for distributed systems next
 
 based in mexico · open to remote + internships
 
-rn: building out APIRestGO — concurrent, distributed-systems-style backend in go
+rn: building out gamefactor-api — concurrent, distributed-systems-style backend in go
 
 **stack**
 
